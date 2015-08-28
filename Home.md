@@ -14,3 +14,8 @@ Time to time 'qtc-master' and 'qtc-#.#' branches synced with upstream sources an
 # Building
 
 See README.txt  
+
+# Direct parsing CMakeLists.txt
+
+1. Parser present at the 'parser' branch.
+2. libcmake: http://www.cmake.org/pipermail/cmake/2004-September/005501.html
